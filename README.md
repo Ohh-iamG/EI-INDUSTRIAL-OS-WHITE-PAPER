@@ -12,11 +12,11 @@
 
 ## 1. Executive Summary
 
-**INDUSTRIAL OS™** is the sovereign industrial telemetry, compliance, and verification operating system within the EARTH—I™ ecosystem. It provides governments, regulators, and authorized institutions with a complete, tamper-proof, and jurisdiction-locked industrial monitoring and audit platform. The system ensures that all industrial activity — including energy consumption, water usage, carbon emissions, labor integrity, compliance behavior, and ecological asset health — is monitored, validated, and stored within sovereign boundaries.
+**INDUSTRIAL OS™** is the sovereign industrial telemetry, compliance, and verification operating system within the EARTH—I™ ecosystem. It provides governments, regulators, and authorized institutions with a complete, tamper-proof, and jurisdiction-locked industrial monitoring and audit platform. The system ensures that all industrial activity — including energy consumption, water usage, carbon emishsions, labor integrity, compliance behavior, and ecological asset health — is monitored, validated, and stored within sovereign boundaries.
 
 INDUSTRIAL OS™ integrates real-time telemetry ingestion, anomaly detection, sovereign authentication, cryptographic vaulting, and a multi-stage audit pipeline. These layers work together to ensure that industrial reporting is accurate, legally defensible, and aligned with Natural Law principles. The system is engineered to detect extraction-first industrial behaviour, ecological stress, and compliance drift, providing regulators with the tools required to enforce environmental and industrial legislation.
 
-As one of the three core operating systems within the EARTH—I™ ecosystem—alongside **BIOSPHERE OS/** and **ATMOSPHERIC OS/** —this system forms a unified sovereign technology stack. Together, they support environmental governance, industrial compliance, ecological regeneration, and human layer oversight, providing the industrial truth infrastructure required for national environmental accounting and sovereign compliance enforcement.
+As one of the three core operating systems within the EARTH—I™ ecosystem—alongside **BIOSPHERE OS™** and **ATMOSPHERIC OS™** —this system forms a unified sovereign technology stack. Together, they support environmental governance, industrial compliance, ecological regeneration, and human layer oversight, providing the industrial truth infrastructure required for national environmental accounting and sovereign compliance enforcement.
 
 ---
 
