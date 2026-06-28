@@ -1,4 +1,5 @@
-# INDUSTRIAL OS™ 
+# INDUSTRIAL OS™     <img width="79.4" height="112.3" alt="orange" src="https://github.com/user-attachments/assets/7bc819ab-48bd-4515-83dc-f562bbfe187e" />
+
 <img width="1200" height="25" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
 ### Sovereign Industrial Telemetry, Compliance, and Verification Operating System
@@ -41,9 +42,7 @@ INDUSTRIAL OS™ integrates directly with **Ethics Gate™**, **Drift Guard™**
 ### 2.4 Support for National Industrial Legislation
 The system is engineered to support government agencies in meeting statutory obligations, including emissions reporting boundaries, water usage compliance, labor integrity verification, and national environmental accounting.
 
----
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
-
 
 ## 3. System Architecture
 
@@ -70,6 +69,7 @@ Natural Law principles form the core foundation of the platform. The system oper
 |  SOVEREIGN LEDGER   | <--- |   ETHICS GATE™   | <--- | STAGE 2 AUDIT CORE |
 | (Immutable Records) |      | (Compliance Check|      |  (Drift Analysis)  |
 +---------------------+      +------------------+      +--------------------+
+
 ```
 3.2 Security Controls & Integrations
 *Ethics Gate™ Integration: Evaluates telemetry for integrity and completeness before it enters the core data pipeline. Data that fails verification is immediately rejected.
@@ -136,7 +136,6 @@ To maintain reliable enforcement and monitoring capabilities at a national scale
 
 * **C.1 Ledger Entry: Stage 2 Report** `Entry ID: STG2-REP-20260612-004 | Node: IND-WA-00388 | Compliance Status: Non-Compliant | Integrity Hash: 3a8d1f2c9b4e7a6d8f5c0e1b2a3f4e5d6c7b8a9f0e1d2c3b4a5f6e7d8c9b0a1f`
 
----
 
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
@@ -146,9 +145,6 @@ To maintain reliable enforcement and monitoring capabilities at a national scale
 | BIOPHYSICAL OS™ | INDUSTRIAL OS™ | ATMOSPHERIC OS™ |
 
 | are trademarks of Earth‑I Ltd | ABN 15 698 228 692 | Australia | All rights reserved 2026 |
-
----
-
 
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
