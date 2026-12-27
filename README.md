@@ -144,7 +144,7 @@ To maintain reliable enforcement and monitoring capabilities at a national scale
 
 | BIOPHYSICAL OS™ | INDUSTRIAL OS™ | ATMOSPHERIC OS™ |
 
-| are trademarks of Earth‑I Ltd | ABN 15 698 228 692 | Australia | All rights reserved 2026 |
+| are unregistered trade marks of EARTHI PTY. LTD. (applications pending) | ABN 15 698 220 692 | Australia | All rights reserved 2026 |
 
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
