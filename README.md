@@ -139,12 +139,10 @@ To maintain reliable enforcement and monitoring capabilities at a national scale
 
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
-### Trademarks & Legal Notices
-| EARTH—I™ | Ethics Gate™ | Drift Guard™ | 100-Domain Alignment Matrix™ | Regeneration OS™ | Rhythm Engine™ | Return Metrics™ |
 
-| BIOPHYSICAL OS™ | INDUSTRIAL OS™ | ATMOSPHERIC OS™ |
-
-| are trademarks of Earth‑I Ltd | ABN 15 698 228 692 | Australia | All rights reserved 2026 |
 
 <img width="1200" height="50" alt="INDUSTRIAL OS" src="https://github.com/user-attachments/assets/408307ec-bf4c-4266-a6c1-d068acb180a4" />
 
+---
+
+EARTH‑I™ is a trademark of EARTH‑I, trading as Earthi Pty Ltd. ABN 15 698 220 692 | Australia | All rights reserved 2026.
